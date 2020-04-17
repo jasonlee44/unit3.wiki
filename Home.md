@@ -1,3 +1,3 @@
 # Y10 Coding - Unit 3
 
-![](https://techcrunch.com/wp-content/uploads/2015/04/codecode.jpg)
+![](https://miro.medium.com/max/3200/0*QUqE4WGF8_cC9bIl.jpg)
